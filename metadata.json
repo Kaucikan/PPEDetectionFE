@@ -1,0 +1,7 @@
+{
+  "name": "SafeGuard PPE Detection",
+  "description": "An enterprise-grade PPE (Personal Protective Equipment) violation detection system using Gemini Vision for real-time monitoring and safety compliance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
